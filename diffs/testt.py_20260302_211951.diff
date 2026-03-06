@@ -1,0 +1,15 @@
+--- previous
++++ current
+@@ -3,12 +3,6 @@
+ from datetime import date, datetime
+ import pandas as pd
+ def employee_dashboard(username):
+-
+-    if st.sidebar.button("Logout"):
+-        st.session_state.logged_in = False
+-        st.session_state.username = None
+-        st.session_state.user_type = None
+-        st.experimental_rerun()
+ 
+     st.title("Employee Dashboard")
+     
